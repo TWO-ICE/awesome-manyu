@@ -157,6 +157,26 @@
     {
       "repo": "rookiestar28/MiniMaxH3-Studio",
       "desc": "Direct MiniMax H3 like a pro: Idea in, finished video out. A c…"
+    },
+    {
+      "repo": "jackotom/hongguo-drama",
+      "desc": "[暂停维护] 红果短剧桌面版 · 支持 M 系列 Mac、Intel Mac 和 Windows · 三来源搜索、播放、下载…"
+    },
+    {
+      "repo": "N3urda/hongguoTV",
+      "desc": "安卓 TV 红果短剧客户端"
+    },
+    {
+      "repo": "kiroswu/hongguo-shortdramabox",
+      "desc": "红果短剧电脑版，非官方，极致小巧（约6M）、免安装、免登录、无广告、跨平台（支持Windows、MacOS和Linux）、跨…"
+    },
+    {
+      "repo": "chatman-media/timeline-studio",
+      "desc": "Timeline Studio - Video Editing with AI"
+    },
+    {
+      "repo": "ILikeVideo/HongGuoTV",
+      "desc": "红果TV：免费的 Android 电视短剧与漫剧客户端，支持可选登录、账号片单同步、点赞收藏、评论、彩色弹幕、全库搜索与遥控…"
     }
   ],
   "skills": [
@@ -287,6 +307,30 @@
     {
       "repo": "bozhouDev/video-skills-toolkit",
       "desc": "Video skills toolkit for Remotion talking-head, sketch story, …"
+    },
+    {
+      "repo": "heygen-com/hyperframes",
+      "desc": "Open-source AI video editor: edit your own footage, or create …"
+    },
+    {
+      "repo": "OpenMontageInc/OpenMontage",
+      "desc": "World's first open-source, agentic video production system. 12…"
+    },
+    {
+      "repo": "alchaincyf/huashu-art-motion",
+      "desc": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。"
+    },
+    {
+      "repo": "geeklee/srt-whiteboard-animation",
+      "desc": "将 SRT 字幕做成暖米黄纸张底的流式笔迹白板手绘动画 skill：mask 分区遮罩编排 + stream 连续笔迹（in…"
+    },
+    {
+      "repo": "Vincentwei1021/anything2explainer",
+      "desc": "Topic in, narrated explainer video out. A Claude Code / Codex …"
+    },
+    {
+      "repo": "Vincentwei1021/video-talkcraft",
+      "desc": "Agent skill that turns Claude Code / Codex into a motion-desig…"
     }
   ],
   "img": [
@@ -377,6 +421,18 @@
     {
       "repo": "Comfy-Org/ComfyUI",
       "desc": "The most powerful and modular diffusion model GUI, api and bac…"
+    },
+    {
+      "repo": "hacksider/Deep-Live-Cam",
+      "desc": "real time face swap and one-click video deepfake with only a s…"
+    },
+    {
+      "repo": "NVlabs/Sana",
+      "desc": "SANA & Sol: Efficient Generative Models and Full-Stack Trainin…"
+    },
+    {
+      "repo": "nadermx/backgroundremover",
+      "desc": "Background Remover lets you Remove Background from images and …"
     }
   ],
   "video": [
@@ -482,6 +538,18 @@
     {
       "repo": "MaLunan/AIGCCanvasFlow",
       "desc": "基于 Vue 3 + VueFlow 的 AIGC 无限画布工作流编辑器。类似可灵、libTv等编辑器，"
+    },
+    {
+      "repo": "ChenShuo2004/cs-board",
+      "desc": "将参考声音和中文文案自动生成白板动画视频的本地 AI 工具。"
+    },
+    {
+      "repo": "jianzhnie/awesome-text-to-video",
+      "desc": "A Survey on Text-to-Video Generation/Synthesis"
+    },
+    {
+      "repo": "shengshu-ai/Vidu-S",
+      "desc": "Vidu S: Real-Time Interactive, Editable, and Spatial Video Gen…"
     }
   ],
   "audio": [
@@ -595,6 +663,34 @@
     {
       "repo": "toki-plus/ai-highlight-clip",
       "desc": "AI驱动的长视频高光剪辑工具，自动将数小时的课程、访谈、直播回放转化为数十个爆款短视频。内置Whisper语音识别、大模型(…"
+    },
+    {
+      "repo": "rany2/edge-tts",
+      "desc": "Python library and CLI for Microsoft Edge's online text-to-spe…"
+    },
+    {
+      "repo": "jianchang512/ChatTTS-ui",
+      "desc": "一个简单的本地网页界面，使用ChatTTS将文字合成为语音，同时支持对外提供API接口。A simple native we…"
+    },
+    {
+      "repo": "x007xyz/flycut-caption",
+      "desc": "A complete video subtitle editing React component with AI-powe…"
+    },
+    {
+      "repo": "byjlw/video-analyzer",
+      "desc": "Analyze videos using LLMs, Computer Vision and Automatic Speec…"
+    },
+    {
+      "repo": "threerocks/sweety-handdraw-video",
+      "desc": "从主题或文章制作完整手绘讲解视频：按部位描线、逐字书写、VoiceStudio 配音、五项内置制作依赖。"
+    },
+    {
+      "repo": "liangdabiao/AI-generated-English-podcast-videos",
+      "desc": "一键生成英文教育短视频 - 自动生成双人流畅对话、语音讲解、教育单词图片。AI生成英语对话的播客视频！一键生成，下载视频，学…"
+    },
+    {
+      "repo": "Jehuge/video-Ai-note",
+      "desc": "一个智能视频笔记生成工具，支持自动提取视频音频、转写文字，并使用 AI 生成结构化笔记,新增bilibili 视频下载功能。…"
     }
   ],
   "translate": [
@@ -645,6 +741,14 @@
     {
       "repo": "my-name-is-alan/iDuanJu",
       "desc": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱…"
+    },
+    {
+      "repo": "xiaohuailabs/xiaohu-video-translate",
+      "desc": "对 AI 说一句话，把外语视频自动配上中文字幕 —— 下载/转写/翻译/润色/烧录一条龙，全程本地，转写零 API 费"
+    },
+    {
+      "repo": "xuliang2024/video-watermark-remover",
+      "desc": "开源视频去水印工具：AI 无痕去水印、批量去水印、视频水印去除、抖音去水印，支持视频去字幕、去硬字幕与视频擦除，面向短剧出海…"
     }
   ],
   "compose": [
@@ -712,6 +816,18 @@
     {
       "repo": "kociii/youmedhub",
       "desc": "一个基于 AI的视频分析、剪辑工具"
+    },
+    {
+      "repo": "palmier-io/palmier-pro",
+      "desc": "macOS video editor built for AI"
+    },
+    {
+      "repo": "modstart-lib/aigcpanel",
+      "desc": "AIGCPanel 是一个简单易用的一站式AI数字人系统，支持视频合成、声音合成、声音克隆，简化本地模型管理、一键导入和使用…"
+    },
+    {
+      "repo": "Hao0321/video-autopilot-kit",
+      "desc": "Fill-in-your-own-data framework for YouTube / short-form video…"
     }
   ],
   "writing": [
@@ -798,6 +914,10 @@
     {
       "repo": "dav-niu474/huobao-drama-ai",
       "desc": "🎬 AI短剧创作平台 — 从剧本到成片，一站式AI短剧制作工作台。支持70+大模型(GLM5.1/DeepSeek V4/Q…"
+    },
+    {
+      "repo": "ydsgangge-ux/dramatica-flow",
+      "desc": "深度集成 Dramatica 理论与 5 层 Agent 写作管线的下一代 AI 自动写小说引擎，支持因果链管理、多线叙事与…"
     }
   ],
   "directing": [
@@ -1024,6 +1144,14 @@
     {
       "repo": "huangserva/ComfyUI_MiniMaxH3_Director",
       "desc": "ComfyUI MiniMax H3 Director workflow"
+    },
+    {
+      "repo": "freestylefly/director_ai",
+      "desc": "AI 漫剧制作 APP，能一键生成剧本、分镜及合成视频，让你在手机上也能快速制作漫剧。"
+    },
+    {
+      "repo": "win4r/video-director",
+      "desc": "A Claude skill for directing, building and verifying code-rend…"
     }
   ],
   "prompts": [
@@ -1154,6 +1282,22 @@
     {
       "repo": "ZeroLu/awesome-seedance",
       "desc": "The ultimate collection of high-fidelity Seedance 2.0 prompts …"
+    },
+    {
+      "repo": "lemomo-ai/lemo-opuscar",
+      "desc": "A toolbox of film styles made in code for Claude Code: 99 read…"
+    },
+    {
+      "repo": "yihui-dev/awesome-opus5-5-videos",
+      "desc": "A growing collection of viral videos made with Claude Opus 5.5…"
+    },
+    {
+      "repo": "Vincentwei1021/mg-styles-15",
+      "desc": "15 motion design styles, each made by Claude Opus 5.5 writing …"
+    },
+    {
+      "repo": "liangdabiao/ecom-video-seedance-prompt",
+      "desc": "这是一个基于deepseek-v4-flash-vision 视觉deepseek大模型的复刻带货爆款视频Skill, 会生…"
     }
   ]
 }
