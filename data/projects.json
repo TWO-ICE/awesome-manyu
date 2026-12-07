@@ -571,6 +571,10 @@
       "custom_license": "CC BY-NC-SA"
     },
     {
+      "repo": "hehehai/AudioSmith",
+      "desc": "开源 macOS 本地离线 TTS 与音色克隆桌面工具"
+    },
+    {
       "repo": "facebookresearch/audiocraft",
       "desc": "Meta MusicGen/AudioGen，BGM 与音效生成"
     },
