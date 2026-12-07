@@ -177,6 +177,10 @@
     {
       "repo": "ILikeVideo/HongGuoTV",
       "desc": "红果TV：免费的 Android 电视短剧与漫剧客户端，支持可选登录、账号片单同步、点赞收藏、评论、彩色弹幕、全库搜索与遥控…"
+    },
+    {
+      "repo": "eynalliomer/vidbucks",
+      "desc": "Reference-to-video studio for AI coding agents: measures a ref…"
     }
   ],
   "skills": [
@@ -331,6 +335,10 @@
     {
       "repo": "Vincentwei1021/video-talkcraft",
       "desc": "Agent skill that turns Claude Code / Codex into a motion-desig…"
+    },
+    {
+      "repo": "neilsonnn/image-blaster",
+      "desc": "An image-to-world skillset for Claude"
     }
   ],
   "img": [
@@ -749,6 +757,10 @@
     {
       "repo": "xuliang2024/video-watermark-remover",
       "desc": "开源视频去水印工具：AI 无痕去水印、批量去水印、视频水印去除、抖音去水印，支持视频去字幕、去硬字幕与视频擦除，面向短剧出海…"
+    },
+    {
+      "repo": "JimLiu/baocut",
+      "desc": "BaoCut: an AI video agent with an editable timeline. Transcrib…"
     }
   ],
   "compose": [
@@ -828,6 +840,10 @@
     {
       "repo": "Hao0321/video-autopilot-kit",
       "desc": "Fill-in-your-own-data framework for YouTube / short-form video…"
+    },
+    {
+      "repo": "ihmily/StreamCap",
+      "desc": "Multi-Platform Live Stream Automatic Recording Tool | 多平台直播流自动…"
     }
   ],
   "writing": [
@@ -918,6 +934,10 @@
     {
       "repo": "ydsgangge-ux/dramatica-flow",
       "desc": "深度集成 Dramatica 理论与 5 层 Agent 写作管线的下一代 AI 自动写小说引擎，支持因果链管理、多线叙事与…"
+    },
+    {
+      "repo": "EthanYoQ/Pagekin",
+      "desc": "书童 Pagekin，免费 AI 小说写作软件，适合长篇小说和网文写作。Free, open-source AI novel…"
     }
   ],
   "directing": [
@@ -1152,6 +1172,10 @@
     {
       "repo": "win4r/video-director",
       "desc": "A Claude skill for directing, building and verifying code-rend…"
+    },
+    {
+      "repo": "HeyChengC/vibe-knowledge-film",
+      "desc": "抖音爆款Vibe知识大赏知识短片skill，深度拆解爆款视频，复刻画风，导演分镜表，自动配音效，一键出片"
     }
   ],
   "prompts": [
@@ -1298,6 +1322,18 @@
     {
       "repo": "liangdabiao/ecom-video-seedance-prompt",
       "desc": "这是一个基于deepseek-v4-flash-vision 视觉deepseek大模型的复刻带货爆款视频Skill, 会生…"
+    },
+    {
+      "repo": "JGRFW/comfyui-AICG3D",
+      "desc": "短剧工作台 | 无限时长视频的 MiniMax H3 工作流 | ComfyUI 本地短剧与长视频生成插件 | 2026-1…"
+    },
+    {
+      "repo": "shiz81463/your-best-AIGC-end-to-end-Director",
+      "desc": "End-to-end AI vertical short-drama agent pipeline (Storyboard …"
+    },
+    {
+      "repo": "gnipbao/video-to-mannequin",
+      "desc": "Agent Skill：将任意真人/群舞/卡通视频转换为高质感 3D 标准白模/红白模动作母版（含睁眼眼神复刻、防审核拦截着…"
     }
   ]
 }
