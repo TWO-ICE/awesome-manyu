@@ -181,6 +181,18 @@
     {
       "repo": "eynalliomer/vidbucks",
       "desc": "Reference-to-video studio for AI coding agents: measures a ref…"
+    },
+    {
+      "repo": "3441293738/creatorhub",
+      "desc": "本地优先的 11 平台 AI 创作与矩阵工作台：采集监控与增长预警 → AI 文案拆解 → 视频二创无限画布 → 矩阵群发（…"
+    },
+    {
+      "repo": "Agions/sielmi",
+      "desc": "sielmi 剧枢 — Rust Native + 6-Agent AI 影视叙事与剪映工程自动化创作桌面工作台 (Taur…"
+    },
+    {
+      "repo": "Agions/luemi",
+      "desc": "luemi · 映微 — 一字入微，声影成卷。全平台原生 AI 动态漫剧创作工作台（Flutter · OpenAI 兼容 …"
     }
   ],
   "skills": [
@@ -339,6 +351,46 @@
     {
       "repo": "neilsonnn/image-blaster",
       "desc": "An image-to-world skillset for Claude"
+    },
+    {
+      "repo": "0xsline/OpenChatCut",
+      "desc": "Open-source, local-first conversational AI video editor with a…"
+    },
+    {
+      "repo": "cclank/lanshu-create-ai-presenter-video",
+      "desc": "Provider-neutral Codex Skill for producing verified AI present…"
+    },
+    {
+      "repo": "adunext/adu-motion-video",
+      "desc": "阿杜的 AI 剪辑 Skill｜全系列模板已升级为 MotionGit .motion 开放格式，下载后直接发给助手即可创作…"
+    },
+    {
+      "repo": "JimmySadek/video-fetcher-to-markdown",
+      "desc": "Portable AI-agent skill: turn YouTube, Instagram, TikTok, X an…"
+    },
+    {
+      "repo": "liyupi/ai-promo-video-maker",
+      "desc": "一句话让 AI 帮你做产品宣传片！把产品名或网址告诉 Cursor、Claude Code、Codex 等 AI 编程工具，…"
+    },
+    {
+      "repo": "soyenriquerocha/editor-pro-max",
+      "desc": "AI-powered video editor by @soyenriquerocha — built with Remot…"
+    },
+    {
+      "repo": "xiazhuo123456789/vibe-knowledge-video",
+      "desc": "Vibe知识大赏风格 AI 知识视频 Skill — 纯代码生成电影感知识短视频（无配音·双语字幕·合成BGM·历史文献再现…"
+    },
+    {
+      "repo": "like-attract/video-to-note",
+      "desc": "本地优先的视频→结构化笔记服务：B站/抖音/本地视频，平台字幕+本地离线转写，LLM 生成带时间轴笔记；桌面应用 / MCP…"
+    },
+    {
+      "repo": "ALBEDO-TABAI/video-copy-analyzer",
+      "desc": "Video Copy Analyzer - AI-powered video transcription and copyw…"
+    },
+    {
+      "repo": "sugarforever/boring-video-studio",
+      "desc": "小木头的个人视频流水线 Agent Skill"
     }
   ],
   "img": [
@@ -1176,6 +1228,14 @@
     {
       "repo": "HeyChengC/vibe-knowledge-film",
       "desc": "抖音爆款Vibe知识大赏知识短片skill，深度拆解爆款视频，复刻画风，导演分镜表，自动配音效，一键出片"
+    },
+    {
+      "repo": "xeronsh/KomaSlate",
+      "desc": "KomaSlate — 基于 DeepSeek Harness (DSH) 的开源 AI 短片制作工作室 | Local-f…"
+    },
+    {
+      "repo": "mileson/chaojifeng-video-content-creator",
+      "desc": "Agent Skill for Chinese-language video production: script, sto…"
     }
   ],
   "prompts": [
@@ -1334,6 +1394,10 @@
     {
       "repo": "gnipbao/video-to-mannequin",
       "desc": "Agent Skill：将任意真人/群舞/卡通视频转换为高质感 3D 标准白模/红白模动作母版（含睁眼眼神复刻、防审核拦截着…"
+    },
+    {
+      "repo": "10291124jcjc-dotcom/ai-science-series",
+      "desc": "AI 科普短剧 Skill：外星人陪你打赌，查证 + 剧情架构 + 自动出即梦分镜和视频提示词 | Realistic tw…"
     }
   ]
 }
