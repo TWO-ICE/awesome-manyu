@@ -23,7 +23,7 @@
 > 中文世界最全的开源漫剧工具地图：**按生产流水线分类 · License 红绿灯 · 数据每周自动刷新**
 
 <!-- manyu:meta -->
-📊 收录 **338** 个项目 ｜ 数据更新于 **2026-12-14** ｜ 由 GitHub Actions 每周自动刷新
+📊 收录 **339** 个项目 ｜ 数据更新于 **2026-12-14** ｜ 由 GitHub Actions 每周自动刷新
 <!-- /manyu:meta -->
 
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](./LICENSE)
@@ -104,6 +104,7 @@
 | [creatorhub](https://github.com/3441293738/creatorhub) | 5076 | 本地优先的 11 平台 AI 创作与矩阵工作台：采集监控与增长预警 → AI 文案拆解 → 视频二创无限画布 → 矩阵群发（… | ⚠️ 自定义（读原文） |
 | [sielmi](https://github.com/Agions/sielmi) | 477 | sielmi 剧枢 — Rust Native + 6-Agent AI 影视叙事与剪映工程自动化创作桌面工作台 (Taur… | ✅ MIT |
 | [luemi](https://github.com/Agions/luemi) | 141 | luemi · 映微 — 一字入微，声影成卷。全平台原生 AI 动态漫剧创作工作台（Flutter · OpenAI 兼容 … | ✅ MIT |
+| [drama-mesh](https://github.com/Zoybzo/drama-mesh) | 0 | Web 短剧工作台，局域网多人协作，FFmpeg 导出 | ✅ MIT |
 <!-- /manyu:table:allinone -->
 
 ## 二、🤖 编剧与 Agent Skills（漫剧圈新物种）
