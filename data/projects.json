@@ -193,6 +193,10 @@
     {
       "repo": "Agions/luemi",
       "desc": "luemi · 映微 — 一字入微，声影成卷。全平台原生 AI 动态漫剧创作工作台（Flutter · OpenAI 兼容 …"
+    },
+    {
+      "repo": "Zoybzo/drama-mesh",
+      "desc": "Web 短剧工作台，局域网多人协作，FFmpeg 导出"
     }
   ],
   "skills": [
