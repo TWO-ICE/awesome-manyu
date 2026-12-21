@@ -1252,6 +1252,18 @@
     {
       "repo": "mileson/chaojifeng-video-content-creator",
       "desc": "Agent Skill for Chinese-language video production: script, sto…"
+    },
+    {
+      "repo": "yuzhang-zhong/roblox-style-video",
+      "desc": "Roblox 方块人竖屏短片：分镜、提示词与角色防跑形"
+    },
+    {
+      "repo": "yuzhang-zhong/minecraft-style-video",
+      "desc": "我的世界体素风短片：分镜、提示词、本地 3D 预演"
+    },
+    {
+      "repo": "yuzhang-zhong/lego-style-video",
+      "desc": "乐高定格短片：人仔一致性、分镜、提示词与预演"
     }
   ],
   "prompts": [
