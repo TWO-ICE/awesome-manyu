@@ -193,6 +193,10 @@
     {
       "repo": "Agions/luemi",
       "desc": "luemi · 映微 — 一字入微，声影成卷。全平台原生 AI 动态漫剧创作工作台（Flutter · OpenAI 兼容 …"
+    },
+    {
+      "repo": "nexu-io/opentv",
+      "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral shor…"
     }
   ],
   "skills": [
@@ -391,6 +395,10 @@
     {
       "repo": "sugarforever/boring-video-studio",
       "desc": "小木头的个人视频流水线 Agent Skill"
+    },
+    {
+      "repo": "liangdabiao/whiteboard-teacher-video",
+      "desc": "MG动画视频skill, 抖音爆款Vibe知识大赏知识短片 ， 自动配音效，一键出片。图文讲解视频 skill —— 把讲解…"
     }
   ],
   "img": [
@@ -493,6 +501,10 @@
     {
       "repo": "nadermx/backgroundremover",
       "desc": "Background Remover lets you Remove Background from images and …"
+    },
+    {
+      "repo": "ffroliva/gflow-cli",
+      "desc": "gflow (gflow-cli) — Google Flow MCP server and CLI: Veo 3.1 an…"
     }
   ],
   "video": [
@@ -896,6 +908,10 @@
     {
       "repo": "ihmily/StreamCap",
       "desc": "Multi-Platform Live Stream Automatic Recording Tool | 多平台直播流自动…"
+    },
+    {
+      "repo": "efarsoft/DramaClip",
+      "desc": "DramaClip 是一款专注于短剧自动高光剪辑的智能系统，采用单系统双模式设计，无需部署多套系统，用户可根据需求自由选择“…"
     }
   ],
   "writing": [
