@@ -399,6 +399,10 @@
     {
       "repo": "liangdabiao/whiteboard-teacher-video",
       "desc": "MG动画视频skill, 抖音爆款Vibe知识大赏知识短片 ， 自动配音效，一键出片。图文讲解视频 skill —— 把讲解…"
+    },
+    {
+      "repo": "lonely-dance-lab/ai-video-guide",
+      "desc": "AI 视频不完全指南：系列文章配套的开源 skill 合集"
     }
   ],
   "img": [
@@ -763,6 +767,10 @@
     {
       "repo": "Jehuge/video-Ai-note",
       "desc": "一个智能视频笔记生成工具，支持自动提取视频音频、转写文字，并使用 AI 生成结构化笔记,新增bilibili 视频下载功能。…"
+    },
+    {
+      "repo": "JerrIsTheBesta/AI-Short-Drama-Studio",
+      "desc": "剧流 Studio：开源 AI短剧生成 / AI短剧工作台，支持 LLM、视觉理解、生图、图生视频、配音、字幕与视频剪辑。O…"
     }
   ],
   "translate": [
@@ -1006,6 +1014,14 @@
     {
       "repo": "EthanYoQ/Pagekin",
       "desc": "书童 Pagekin，免费 AI 小说写作软件，适合长篇小说和网文写作。Free, open-source AI novel…"
+    },
+    {
+      "repo": "jiabenguiyin/hongguo-watch",
+      "desc": "红果终端 · 开源非官方红果短剧手表版，适配圆屏和方屏安卓手表。支持短剧、漫剧、小说阅读、听书、AI 搜剧、离线缓存、DLN…"
+    },
+    {
+      "repo": "dav-niu474/StarStage-drama-ai",
+      "desc": "🎬 AI短剧创作平台 — 从剧本到成片，一站式AI短剧制作工作台。支持70+大模型(GLM5.1/DeepSeek V4/Q…"
     }
   ],
   "directing": [
@@ -1252,6 +1268,10 @@
     {
       "repo": "mileson/chaojifeng-video-content-creator",
       "desc": "Agent Skill for Chinese-language video production: script, sto…"
+    },
+    {
+      "repo": "echoD886/dramacanva",
+      "desc": "Open-source frontend for AI filmmaking and short dramas: story…"
     }
   ],
   "prompts": [
