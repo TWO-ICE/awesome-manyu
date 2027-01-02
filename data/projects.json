@@ -197,6 +197,10 @@
     {
       "repo": "nexu-io/opentv",
       "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral shor…"
+    },
+    {
+      "repo": "yuanweizhang94-crypto/ywave-studio-kit",
+      "desc": "零依赖开源AI漫剧工作台：分镜、断点CLI、MCP与Skill"
     }
   ],
   "skills": [
@@ -920,6 +924,10 @@
     {
       "repo": "efarsoft/DramaClip",
       "desc": "DramaClip 是一款专注于短剧自动高光剪辑的智能系统，采用单系统双模式设计，无需部署多套系统，用户可根据需求自由选择“…"
+    },
+    {
+      "repo": "imzyw/jianying-capcut-draft-mcp",
+      "desc": "纯本地零依赖剪映草稿与达芬奇FCPXML批量组装CLI及MCP"
     }
   ],
   "writing": [
